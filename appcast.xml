@@ -8,6 +8,22 @@
         <language>en</language>
         <!-- Add new versions above this line -->
         <item>
+            <title>Version 1.5.0</title>
+            <sparkle:version>30</sparkle:version>
+            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+            <description><![CDATA[
+                <h2>What's New in 1.5.0</h2><ul><li>Import MP3, M4A, and WAV recordings for on-device transcription. Drop a file into Recordings or press ⌘O, then find the finished transcript under Imports.</li><li>Follow import progress and cancel without adding an unfinished transcript to history.</li><li>Dictation preserves your existing clipboard contents when pasting and respects changes you make to the clipboard during the paste.</li></ul>
+            ]]></description>
+            <pubDate>Fri, 04 Dec 2026 09:42:49 -0800</pubDate>
+            <enclosure
+                url="https://github.com/victorBaro/nanovoice-releases/releases/download/v1.5.0/NanoVoice.dmg"
+                sparkle:edSignature="19MpOA1VFwgxpqHkJk8JxqdRMYw5tAP3NPdbZiDERX2xfBZV8dfyLUM2cPoMfsbtz0l3utLWW6VCwM244ygLCg=="
+                length="30721321"
+                type="application/octet-stream"/>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+        </item>
+
+        <item>
             <title>Version 1.4.2</title>
             <sparkle:version>29</sparkle:version>
             <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
