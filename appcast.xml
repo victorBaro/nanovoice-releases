@@ -8,6 +8,22 @@
         <language>en</language>
         <!-- Add new versions above this line -->
         <item>
+            <title>Version 1.6.0</title>
+            <sparkle:version>31</sparkle:version>
+            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+            <description><![CDATA[
+                <h2>What's New in 1.6.0</h2><ul><li>Set a default dictation template for each app with NanoVoice Lifetime. Choose Email for Mail or Message for Slack under Settings → Templates → App Defaults.</li><li>See the active template in the dictation pill. When an app has a default, you can choose a different template for the current recording and keep the saved default for next time.</li></ul>
+            ]]></description>
+            <pubDate>Sat, 05 Dec 2026 12:59:03 -0800</pubDate>
+            <enclosure
+                url="https://github.com/victorBaro/nanovoice-releases/releases/download/v1.6.0/NanoVoice.dmg"
+                sparkle:edSignature="NM42c+2EUTXD5wXAWi8M13+pncgQ+tTsBM5f+JzCHhZARBOKLUeA9EPgQGTEy0XyIN6cd+aK3hInhEX3LIw3AQ=="
+                length="30769669"
+                type="application/octet-stream"/>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+        </item>
+
+        <item>
             <title>Version 1.5.0</title>
             <sparkle:version>30</sparkle:version>
             <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
