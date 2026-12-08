@@ -8,6 +8,22 @@
         <language>en</language>
         <!-- Add new versions above this line -->
         <item>
+            <title>Version 1.7.0</title>
+            <sparkle:version>32</sparkle:version>
+            <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
+            <description><![CDATA[
+                <h2>What's New in 1.7.0</h2><ul><li>Rewrite selected text with your regular Dictate shortcut. Select a passage in a supported editor, start NanoVoice, and say an edit like “make this shorter” or “turn this into bullets.”</li><li>Review the rewrite before applying it. Press ⌘Return to replace the selection or Escape to keep your draft as it is.</li></ul>
+            ]]></description>
+            <pubDate>Tue, 08 Dec 2026 14:12:36 -0800</pubDate>
+            <enclosure
+                url="https://github.com/victorBaro/nanovoice-releases/releases/download/v1.7.0/NanoVoice.dmg"
+                sparkle:edSignature="fGjXCluNfzn6/FS4sh/6WjxpaxPmz1Bezfj//bKqxlweVHbPqr7bXhF9VrxbDeMZe+4bnPD0ymmiOeHAg5JKAA=="
+                length="30867805"
+                type="application/octet-stream"/>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+        </item>
+
+        <item>
             <title>Version 1.6.0</title>
             <sparkle:version>31</sparkle:version>
             <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
