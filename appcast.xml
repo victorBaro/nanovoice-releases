@@ -8,6 +8,22 @@
         <language>en</language>
         <!-- Add new versions above this line -->
         <item>
+            <title>Version 1.8.0</title>
+            <sparkle:version>33</sparkle:version>
+            <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
+            <description><![CDATA[
+                <h2>What's New in 1.8.0</h2><ul><li>Take notes while recording a meeting. NanoVoice uses your notes and the transcript to generate the summary.</li><li>Read the summary, transcript, or your original notes in the redesigned Recordings preview. Copy the visible text with one click.</li><li>Scan recordings by title, type, time, and duration, with keyboard shortcuts shown alongside each row.</li></ul>
+            ]]></description>
+            <pubDate>Thu, 10 Dec 2026 12:19:00 -0800</pubDate>
+            <enclosure
+                url="https://github.com/victorBaro/nanovoice-releases/releases/download/v1.8.0/NanoVoice.dmg"
+                sparkle:edSignature="vXQMMTkJFl5zCNjZTwN6fUW5UGxCm6TD87I0vjETb35A3sdQr8JFkBf+6b/APK1ITiVpb/xEfBvHv8D06dppCg=="
+                length="30923157"
+                type="application/octet-stream"/>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+        </item>
+
+        <item>
             <title>Version 1.7.0</title>
             <sparkle:version>32</sparkle:version>
             <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
