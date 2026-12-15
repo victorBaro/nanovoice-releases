@@ -8,6 +8,22 @@
         <language>en</language>
         <!-- Add new versions above this line -->
         <item>
+            <title>Version 1.9.0</title>
+            <sparkle:version>34</sparkle:version>
+            <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
+            <description><![CDATA[
+                <h2>What's New in 1.9.0</h2><ul><li>Click a passage in a new Apple Speech import to hear it in the original MP3, M4A, or WAV. The transcript highlights each passage as it plays.</li><li>With Lifetime, correct a passage in place or revert it without losing its timing. Search, copy, and send the corrected transcript to NanoPad.</li><li>NanoVoice links to the original audio on your Mac. Keep the file available for playback. Your transcript stays readable if the audio is missing.</li></ul>
+            ]]></description>
+            <pubDate>Tue, 15 Dec 2026 02:58:05 +0100</pubDate>
+            <enclosure
+                url="https://github.com/victorBaro/nanovoice-releases/releases/download/v1.9.0/NanoVoice.dmg"
+                sparkle:edSignature="BNuuKccjjJdVL3buPvz2ibSwN2PIexH6anfHVARwEfirgtjy/5LBL67ITSd9QUbSQwnoczNsT2EczhE7dXsxDA=="
+                length="31066232"
+                type="application/octet-stream"/>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+        </item>
+
+        <item>
             <title>Version 1.8.0</title>
             <sparkle:version>33</sparkle:version>
             <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
