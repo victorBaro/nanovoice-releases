@@ -8,6 +8,22 @@
         <language>en</language>
         <!-- Add new versions above this line -->
         <item>
+            <title>Version 1.9.1</title>
+            <sparkle:version>35</sparkle:version>
+            <sparkle:shortVersionString>1.9.1</sparkle:shortVersionString>
+            <description><![CDATA[
+                <h2>What's New in 1.9.1</h2><ul><li>Fixed an issue where opening Microsoft Teams or browsing chats and calendars could trigger a recording prompt.</li><li>Choose Turn Off Auto-Detection right from the recording prompt to stop meeting prompts in all apps. You can still record manually and turn detection back on in Settings → Meetings.</li></ul>
+            ]]></description>
+            <pubDate>Wed, 16 Dec 2026 08:39:15 +0100</pubDate>
+            <enclosure
+                url="https://github.com/victorBaro/nanovoice-releases/releases/download/v1.9.1/NanoVoice.dmg"
+                sparkle:edSignature="lj+zQfqP4QSoK6DIKoU+CKRWxj2X7jCJGLSkFFFUK2Q5cP+/Xt8db1BzX2DksNKiYvLyzYLNK0lLlE544N5yCg=="
+                length="31068826"
+                type="application/octet-stream"/>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+        </item>
+
+        <item>
             <title>Version 1.9.0</title>
             <sparkle:version>34</sparkle:version>
             <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
